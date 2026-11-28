@@ -116,6 +116,4 @@ interface fa0/0.20
 - Cisco Packet Tracer
 - Switch Catalyst 2960, routeur Router-PT
 
-## 👤 Auteur
 
-Jacob Diakité, étudiant
