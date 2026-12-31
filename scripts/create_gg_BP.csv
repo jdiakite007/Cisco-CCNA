@@ -1,0 +1,49 @@
+﻿Name;Description
+GG-AZU-CA0009-BP-ACHA-P;Utilisateur de l'application BPACK - Role ACHAT (ACHA)
+GG-AZU-CA0009-BP-ACFA-P;Utilisateur de l'application BPACK - Role ACCUEIL FACTU (ACFA)
+GG-AZU-CA0009-BP-SIEG-P;Utilisateur de l'application BPACK - Role SIEGES
+GG-AZU-CA0009-BP-ANRI-P;Utilisateur de l'application BPACK - Role ANIMATION RSS
+GG-AZU-CA0009-BP-CDFA-P;Utilisateur de l'application BPACK - Role CREATEUR DOSS FACT
+GG-AZU-CA0009-BP-COMP-P;Utilisateur de l'application BPACK - Role COMPTA
+GG-AZU-CA0009-BP-DIR-P;Utilisateur de l'application BPACK - Role DIRECTION
+GG-AZU-CA0009-BP-MAEN-P;Utilisateur de l'application BPACK - Role MAINTENANCE ET ENTRETIEN
+GG-AZU-CA0009-BP-REST-P;Utilisateur de l'application BPACK - Role RESTAURATION
+GG-AZU-CA0009-BP-DIRR-P;Utilisateur de l'application BPACK - Role DIRECTION RSS
+GG-AZU-CA0009-BP-COME-P;Utilisateur de l'application BPACK - Role COMEX
+GG-AZU-CA0009-BP-CDGR-P;Utilisateur de l'application BPACK - Role CDG RSS
+GG-AZU-CA0009-BP-ADM2-P;Utilisateur de l'application BPACK - Role ADMIN N2
+GG-AZU-CA0009-BP-ADM1-P;Utilisateur de l'application BPACK - Role Admin N1
+GG-AZU-CA0009-BP-COMH-P;Utilisateur de l'application BPACK - Role COMPTA Hotel
+GG-AZU-CA0009-BP-COMR-P;Utilisateur de l'application BPACK - Role COMPTA RSS
+GG-AZU-CA0009-BP-COMO-P;Utilisateur de l'application BPACK - Role COMPTA Holding
+GG-AZU-CA0009-BP-COMI-P;Utilisateur de l'application BPACK - Role COMPTA International
+GG-AZU-CA0009-BP-CVAF-P;Utilisateur de l'application BPACK - Role COMPTA Validation FOUR
+GG-AZU-CA0009-BP-CDGH-P;Utilisateur de l'application BPACK - Role CDG Holding
+GG-AZU-CA0009-BP-CONS-P;Utilisateur de l'application BPACK - Role CONSULTATION
+GG-AZU-CA0009-BP-VAFO-P;Utilisateur de l'application BPACK - Role VALIDATION FOUR
+GG-AZU-CA0009-BP-DIFI-P;Utilisateur de l'application BPACK - Role DIRFIN
+GG-AZU-CA0009-BP-PRES-P;Utilisateur de l'application BPACK - Role PRESIDENCE
+GG-AZU-CA0009-BP-ACHA-R;Utilisateur de l'application BPACK - Role ACHAT
+GG-AZU-CA0009-BP-ACFA-R;Utilisateur de l'application BPACK - Role ACCUEIL FACTU
+GG-AZU-CA0009-BP-SIEG-R;Utilisateur de l'application BPACK - Role SIEGES
+GG-AZU-CA0009-BP-ANRI-R;Utilisateur de l'application BPACK - Role ANIMATION RSS
+GG-AZU-CA0009-BP-CDFA-R;Utilisateur de l'application BPACK - Role CREATEUR DOSS FACT
+GG-AZU-CA0009-BP-COMP-R;Utilisateur de l'application BPACK - Role COMPTA
+GG-AZU-CA0009-BP-DIR-R;Utilisateur de l'application BPACK - Role DIRECTION
+GG-AZU-CA0009-BP-MAEN-R;Utilisateur de l'application BPACK - Role MAINTENANCE ET ENTRETIEN
+GG-AZU-CA0009-BP-REST-R;Utilisateur de l'application BPACK - Role RESTAURATION
+GG-AZU-CA0009-BP-DIRR-R;Utilisateur de l'application BPACK - Role DIRECTION RSS
+GG-AZU-CA0009-BP-COME-R;Utilisateur de l'application BPACK - Role COMEX
+GG-AZU-CA0009-BP-CDGR-R;Utilisateur de l'application BPACK - Role CDG RSS
+GG-AZU-CA0009-BP-ADM2-R;Utilisateur de l'application BPACK - Role ADMIN N2
+GG-AZU-CA0009-BP-ADM1-R;Utilisateur de l'application BPACK - Role Admin N1
+GG-AZU-CA0009-BP-COMH-R;Utilisateur de l'application BPACK - Role COMPTA Hotel
+GG-AZU-CA0009-BP-COMR-R;Utilisateur de l'application BPACK - Role COMPTA RSS
+GG-AZU-CA0009-BP-COMO-R;Utilisateur de l'application BPACK - Role COMPTA Holding
+GG-AZU-CA0009-BP-COMI-R;Utilisateur de l'application BPACK - Role COMPTA International
+GG-AZU-CA0009-BP-CVAF-R;Utilisateur de l'application BPACK - Role COMPTA Validation FOUR
+GG-AZU-CA0009-BP-CDGH-R;Utilisateur de l'application BPACK - Role CDG Holding
+GG-AZU-CA0009-BP-CONS-R;Utilisateur de l'application BPACK - Role CONSULTATION
+GG-AZU-CA0009-BP-VAFO-R;Utilisateur de l'application BPACK - Role VALIDATION FOUR
+GG-AZU-CA0009-BP-DIFI-R;Utilisateur de l'application BPACK - Role DIRFIN
+GG-AZU-CA0009-BP-PRES-R;Utilisateur de l'application BPACK - Role PRESIDENCE
